@@ -1,0 +1,147 @@
+{
+ "config": {
+  "model_id": "Qwen/Qwen3-0.6B",
+  "contracts": [
+   "tool"
+  ],
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": "all-linear",
+  "lr": 0.0005,
+  "epochs": 1.0,
+  "effective_batch": 8,
+  "batch_size": null,
+  "max_length": 1536,
+  "warmup_steps": 10,
+  "seed": 21,
+  "max_rows": null,
+  "out": "adapters/lr5e-4",
+  "data": null,
+  "mask": "last"
+ },
+ "device": {
+  "device": "cuda",
+  "precision": "fp16",
+  "note": "Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)"
+ },
+ "dataset": {
+  "read": 1058,
+  "after_verdict_filter": 782,
+  "after_dedupe": 727,
+  "rows": 1040,
+  "tokens": 1118648,
+  "supervised_tokens": 34400,
+  "supervised_share": 0.0308
+ },
+ "trainable_params": 10092544,
+ "total_params": 606142464,
+ "steps": 130,
+ "wall_s": 703.9,
+ "loss_log": [
+  {
+   "step": 5,
+   "loss": 0.644
+  },
+  {
+   "step": 10,
+   "loss": 0.2762
+  },
+  {
+   "step": 15,
+   "loss": 0.127
+  },
+  {
+   "step": 20,
+   "loss": 0.081
+  },
+  {
+   "step": 25,
+   "loss": 0.0416
+  },
+  {
+   "step": 30,
+   "loss": 0.0274
+  },
+  {
+   "step": 35,
+   "loss": 0.0123
+  },
+  {
+   "step": 40,
+   "loss": 0.0289
+  },
+  {
+   "step": 45,
+   "loss": 0.0251
+  },
+  {
+   "step": 50,
+   "loss": 0.0271
+  },
+  {
+   "step": 55,
+   "loss": 0.0124
+  },
+  {
+   "step": 60,
+   "loss": 0.0054
+  },
+  {
+   "step": 65,
+   "loss": 0.0207
+  },
+  {
+   "step": 70,
+   "loss": 0.0043
+  },
+  {
+   "step": 75,
+   "loss": 0.0081
+  },
+  {
+   "step": 80,
+   "loss": 0.0216
+  },
+  {
+   "step": 85,
+   "loss": 0.0178
+  },
+  {
+   "step": 90,
+   "loss": 0.0123
+  },
+  {
+   "step": 95,
+   "loss": 0.0028
+  },
+  {
+   "step": 100,
+   "loss": 0.0023
+  },
+  {
+   "step": 105,
+   "loss": 0.0015
+  },
+  {
+   "step": 110,
+   "loss": 0.004
+  },
+  {
+   "step": 115,
+   "loss": 0.0015
+  },
+  {
+   "step": 120,
+   "loss": 0.0029
+  },
+  {
+   "step": 125,
+   "loss": 0.0026
+  },
+  {
+   "step": 130,
+   "loss": 0.0036
+  }
+ ]
+}
